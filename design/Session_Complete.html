@@ -1,0 +1,251 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Session Complete — Vesper</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4febfaadb3f8e4cc===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold-accent': '#D9B563',
+        'light-primary': '#00112B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#142642',
+        'light-on-primary-container': '#7C8DAF',
+        'light-secondary': '#765A0F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFD882',
+        'light-on-secondary-container': '#795D12',
+        'light-tertiary': '#001223',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#002844',
+        'light-on-tertiary-container': '#6F90B2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#D0DAF1',
+        'light-surface-bright': '#F9F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F3FF',
+        'light-surface-container': '#E8EEFF',
+        'light-surface-container-high': '#DFE8FF',
+        'light-surface-container-highest': '#D9E3FA',
+        'light-on-surface': '#121C2C',
+        'light-surface-variant': '#E1E2EA',
+        'light-on-surface-variant': '#44474D',
+        'light-outline': '#75777E',
+        'light-outline-variant': '#C5C6CE',
+        'dark-primary': '#B6C7EB',
+        'dark-on-primary': '#1F314D',
+        'dark-primary-container': '#142642',
+        'dark-on-primary-container': '#7C8DAF',
+        'dark-secondary': '#E7C26E',
+        'dark-on-secondary': '#3F2E00',
+        'dark-secondary-container': '#664C00',
+        'dark-on-secondary-container': '#E3BE6B',
+        'dark-tertiary': '#A8CAEE',
+        'dark-on-tertiary': '#0B3350',
+        'dark-tertiary-container': '#002844',
+        'dark-on-tertiary-container': '#6F90B2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-surface': '#091324',
+        'dark-surface-dim': '#091324',
+        'dark-surface-bright': '#30394B',
+        'dark-surface-container-lowest': '#040E1E',
+        'dark-surface-container-low': '#121C2C',
+        'dark-surface-container': '#162031',
+        'dark-surface-container-high': '#202A3C',
+        'dark-surface-container-highest': '#2B3547',
+        'dark-on-surface': '#D9E3FA',
+        'dark-surface-variant': '#44474D',
+        'dark-on-surface-variant': '#C5C6CE',
+        'dark-outline': '#8E9098',
+        'dark-outline-variant': '#44474D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'ring-progress': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'ring-progress': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'ring-progress': 'cubic-bezier(0.4, 0, 0.2, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
+
+    <!-- Minimal App Header -->
+    <header class="flex items-center justify-between">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-secondary dark:text-dark-secondary border border-light-outline-variant dark:border-dark-outline-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">nights_stay</span>
+        </span>
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Vesper</span>
+      </div>
+
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Return to timer" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-secondary dark:hover:border-dark-secondary transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">timer</span>
+      </button>
+    </header>
+
+    <!-- Celebratory Header -->
+    <section class="flex flex-col items-center text-center gap-gutter-sm pt-gutter-xs">
+      <div class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container border border-light-secondary dark:border-dark-secondary">
+        <span class="material-symbols-outlined text-headline-lg-mobile" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">workspace_premium</span>
+      </div>
+      <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface dark:text-dark-on-surface text-balance">Session Complete</h1>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">
+        45 minutes of uninterrupted deep focus
+      </p>
+    </section>
+
+    <!-- Personalized Achievement Certificate -->
+    <main class="flex flex-col gap-gutter-lg">
+      <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="w-full p-gutter-lg rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-secondary dark:border-dark-secondary flex flex-col gap-gutter-md text-center">
+        <div class="p-gutter-md rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant flex flex-col items-center gap-gutter-md">
+          <header class="flex flex-col items-center gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary dark:text-dark-secondary uppercase tracking-widest">
+              Certificate of Sustained Focus
+            </span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Proudly presented to
+            </p>
+            <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface dark:text-dark-on-surface">
+              Elena Vance
+            </h2>
+          </header>
+
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">
+            For completing a full Deep Focus study interval with quiet discipline and steady concentration.
+          </p>
+
+          <!-- Certificate Metrics -->
+          <div class="w-full grid grid-cols-3 gap-gutter-sm pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="flex flex-col items-center gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Duration</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-secondary dark:text-dark-secondary tabular-nums">45 min</span>
+            </div>
+            <div class="flex flex-col items-center gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Streak</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-secondary dark:text-dark-secondary tabular-nums">7 days</span>
+            </div>
+            <div class="flex flex-col items-center gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Date</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface tabular-nums">Dec 20</span>
+            </div>
+          </div>
+
+          <footer class="w-full flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">No. VSP-2026-1220</span>
+            <span class="inline-flex items-center gap-gutter-xs text-light-secondary dark:text-dark-secondary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">verified</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Verified</span>
+            </span>
+          </footer>
+        </div>
+      </article>
+
+      <!-- Appreciation Letter Layout -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-full p-gutter-lg rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant dark:border-dark-outline-variant">
+          <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Dear Elena,</h3>
+          <span class="material-symbols-outlined text-title-lg text-light-secondary dark:text-dark-secondary" aria-hidden="true">auto_stories</span>
+        </header>
+
+        <div class="flex flex-col gap-gutter-md max-w-prose">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+            In a world full of interruptions, choosing to sit quietly with your work for forty-five uninterrupted minutes is no small feat. You honored your attention today, and that steady presence compounds far beyond a single study block.
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+            Take a slow breath, step away from your desk for a few minutes, and let what you studied settle.
+          </p>
+        </div>
+
+        <footer class="flex flex-col gap-gutter-xs pt-gutter-sm">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">With quiet admiration,</span>
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-secondary dark:text-dark-secondary">Vesper Study</span>
+        </footer>
+      </article>
+    </main>
+
+    <!-- Primary Action Footer -->
+    <footer class="flex flex-col gap-gutter-sm pt-gutter-xs">
+      <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary hover:opacity-90 active:scale-95 transition-transform duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary dark:focus-visible:outline-dark-secondary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">replay</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Begin Another Session</span>
+      </button>
+    </footer>
+
+  </div>
+
+
+</body></html>

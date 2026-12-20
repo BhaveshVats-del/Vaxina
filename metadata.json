@@ -1,0 +1,6 @@
+{
+  "name": "Vesper",
+  "description": "A serene deep-focus study timer that awards personalized certificates and appreciation letters for uninterrupted sessions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
